@@ -11,7 +11,7 @@ import static io.restassured.RestAssured.given;
 public class AuthService {
 
     // This method takes your payload, hits the API, and returns the raw Response
-    public Response login(LoginRequestDTO payload) {
+    public Response loginApi(LoginRequestDTO payload) {
 
         return given()
                 // 1. Attach the base URL and Headers we set up earlier
@@ -22,6 +22,7 @@ public class AuthService {
 
                 // 3. Perform the POST action to the exact endpoint
                 .when()
+
                 .post(Endpoints.LOGIN);
     }
 }

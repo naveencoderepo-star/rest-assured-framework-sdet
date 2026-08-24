@@ -50,15 +50,17 @@ public class ConfigManager {
         return instance;
     }
 
-    // Key kudutha value tharuthu (eg: getProperty("username"))
+
     public String getProperty(String key) {
         return properties.getProperty(key);
     }
 
-    // Base URL edukka oru simple method
+
     public String getBaseUrl() {
+
         return properties.getProperty("baseUrl");
     }
+
     public String getUsername() {
         return properties.getProperty("username");
     }
@@ -66,4 +68,5 @@ public class ConfigManager {
     public String getPassword() {
         return properties.getProperty("password");
     }
+
 }
