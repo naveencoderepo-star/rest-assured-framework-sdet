@@ -41,7 +41,7 @@ public class LoginTest extends BaseTest {
         Assert.assertNotNull(loginResponse.getToken(), "Token should not be null!");
         Assert.assertEquals(loginResponse.getMessage(), "Login Successfully", "Login message mismatch!");
 
-        // Print the extracted token to prove it worked
+
         System.out.println("Successfully Extracted Token: \n" + loginResponse.getToken());
         System.out.println("Successfully Extracted Message: \n" + loginResponse.getMessage());
         System.out.println("Successfully Extracted User ID: \n" + loginResponse.getUserId());
