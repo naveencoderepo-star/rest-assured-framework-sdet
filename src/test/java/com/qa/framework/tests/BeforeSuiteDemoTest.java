@@ -8,6 +8,7 @@ public class BeforeSuiteDemoTest extends BaseTest {
 
     @Test
     public static void firstTest() {
+
         System.out.println("First test is loaded");
     }
 
